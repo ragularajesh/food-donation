@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Food Donation Initiative</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <h1>FeedHope</h1>
+      <nav>
+        <a href="#about">About</a>
+        <a href="#donate">Donate</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container">
+      <h2>Give Food, Give Hope</h2>
+      <p>Your extra food can be someone's full meal. Join us in fighting hunger.</p>
+      <a href="#donate" class="btn">Donate Now</a>
+    </div>
+  </section>
+
+  <section id="about" class="section">
+    <div class="container">
+      <h2>About Us</h2>
+      <p>We are a non-profit organization dedicated to collecting and redistributing excess food to those in need. Our mission is to reduce food waste and feed the hungry.</p>
+    </div>
+  </section>
+
+  <section id="donate" class="section form-section">
+    <div class="container">
+      <h2>Donate Food</h2>
+      <form id="donationForm">
+        <label for="name">Full Name:</label>
+        <input type="text" id="name" required/>
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" required/>
+
+        <label for="food">Type of Food:</label>
+        <input type="text" id="food" required/>
+
+        <label for="quantity">Quantity:</label>
+        <input type="text" id="quantity" required/>
+
+        <label for="location">Pickup Location:</label>
+        <input type="text" id="location" required/>
+
+        <button type="submit" class="btn">Submit Donation</button>
+      </form>
+    </div>
+  </section>
+
+  <section id="contact" class="section">
+    <div class="container">
+      <h2>Contact Us</h2>
+      <p>Email: support@feedhope.org</p>
+      <p>Phone: +1 234 567 890</p>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <p>&copy; 2025 FeedHope. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
